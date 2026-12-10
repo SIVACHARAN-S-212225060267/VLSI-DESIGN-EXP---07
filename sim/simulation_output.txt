@@ -1,0 +1,6 @@
+Time=0 | A=0000 B=0000 Cin=0 | Cout=0 Sum=0000 (0)
+Time=10000 | A=0011 B=0101 Cin=0 | Cout=0 Sum=1000 (8)
+Time=20000 | A=1111 B=0001 Cin=0 | Cout=1 Sum=0000 (16)
+Time=30000 | A=1010 B=0101 Cin=1 | Cout=1 Sum=0000 (16)
+Time=40000 | A=1111 B=1111 Cin=1 | Cout=1 Sum=1111 (31)
+$finish called from file "tb_adder_4bit.v" at time 50 ns
