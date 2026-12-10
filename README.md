@@ -1,6 +1,6 @@
 # Ex No: 07 - Design and Simulation of a 4-Bit Adder Using Verilog
 
-**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** VLSI Design
+**Name:** Sivacharan S  |  **Register No.:** 212225060267  |  **Course:** 19EC410 - VLSI Design
 
 ## Aim
 To design and simulate a **4-bit Adder** using **Verilog HDL** and verify its functionality using **Synopsys VCS**.
