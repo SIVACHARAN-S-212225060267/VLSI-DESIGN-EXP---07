@@ -120,6 +120,17 @@ endmodule
 - Added an exhaustive self-checking loop (512 combinations) so correctness is proven, not just sampled.
 - Added `timescale` and the correct 5-bit width for the expected value (the old `A+B+Cin` expression is only 4 bits wide and prints 0 for 15+1).
 
+## Truth Table and Synopsys VCS Screenshots
+
+### Truth Table
+![Truth Table](https://github.com/user-attachments/assets/567af4cf-875d-448b-b616-40e450d5bbde)
+
+### Simulation Result (Synopsys VCS)
+<img width="1920" height="1080" alt="Simulation Result" src="https://github.com/user-attachments/assets/d4e4b862-de12-400d-9277-2f0f6934cc83" />
+
+### Simulation Waveform (Synopsys VCS)
+<img width="1920" height="1080" alt="Simulation Waveform" src="https://github.com/user-attachments/assets/61c4610e-3788-427f-9634-8ccfc42e591d" />
+
 ## Simulation Output
 ```
 VCD info: dumpfile wave.vcd opened for output.
@@ -136,6 +147,12 @@ tb_adder_4bit.v:39: $finish called at 562000 (1ps)
 ```
 
 ## Simulation Waveform
+
+### Simulated waveform
+![Simulated waveform](images/waveform.png)
+
+*Generated from the simulation data in this repository (`wave.vcd`, Icarus Verilog).*
+
 `wave.vcd` is included in this repository (open with DVE / Verdi / GTKWave).
 
 ## Results
